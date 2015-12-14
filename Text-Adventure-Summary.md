@@ -1,0 +1,1 @@
+With this project one of the biggest problems we had to deal with was how the screen was connected with the Arduino. We kept running into problems because we would follow the diagram of how to connect the lcd screen to the Arduino and it wouldn't work. So when we switched the power and ground wires it started to work and receive signal.   
